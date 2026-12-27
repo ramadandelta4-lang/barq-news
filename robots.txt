@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ramadandelta4-lang.github.io/barq-news/sitemap.xml
